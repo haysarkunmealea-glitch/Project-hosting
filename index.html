@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Practice Webpage</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>Student Practice Webpage</h1>
+        <p>HTML + CSS Practice (Forms + Table Advanced)</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Image Section -->
+        <section class="card-section">
+            <h2>Image Section</h2>
+
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/56/86/5b/56865b86c352f0402e43345a2f9daf81.jpg" alt="Nature View" class="normal-image">
+            </div>
+        </section>
+
+        <!-- Image Circle -->
+        <section class="card-section">
+            <h2>Image Circle</h2>
+
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/56/86/5b/56865b86c352f0402e43345a2f9daf81.jpg" alt="Circle Image" class="circle-image">
+            </div>
+        </section>
+
+        <!-- Image Oval -->
+        <section class="card-section">
+            <h2>Image Oval</h2>
+
+            <div class="image-wrapper">
+                <img src="https://i.pinimg.com/1200x/56/86/5b/56865b86c352f0402e43345a2f9daf81.jpg" alt="Oval Image" class="oval-image">
+            </div>
+        </section>
+
+        <!-- Advanced Table -->
+            <h2>Advanced Table</h2>
+
+            <table class="student-table">
+                <thead>
+                    <tr>
+                        <th rowspan="2">Name</th>
+                        <th colspan="2">Scores</th>
+                        <th rowspan="2">Grade</th>
+                    </tr>
+
+                    <tr>
+                        <th>Math</th>
+                        <th>CS</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Alice</td>
+                        <td>90</td>
+                        <td>95</td>
+                        <td>A</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bob</td>
+                        <td>80</td>
+                        <td>85</td>
+                        <td>B</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Form 1 -->
+        <section class="card-section form-section">
+            <h2>Form 1: Basic Info</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password *</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="file">Upload File</label>
+                    <input type="file" id="file">
+                </div>
+
+                <div class="button-group">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Form 2 -->
+        <section class="card-section form-section">
+            <h2>Form 2: Survey Form</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label for="course">Choose Course *</label>
+
+                    <select id="course" required>
+                        <option value="">-- Select --</option>
+                        <option>HTML</option>
+                        <option>CSS</option>
+                        <option>JavaScript</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+<div class="radio-group">
+                        <label>
+                            <input type="radio" name="gender">
+                            Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender">
+                            Female
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Skills</label>
+
+                    <div class="checkbox-group">
+                        <label><input type="checkbox"> HTML</label>
+                        <label><input type="checkbox"> CSS</label>
+                        <label><input type="checkbox"> JS</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone *</label>
+                    <input type="tel" id="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message"></textarea>
+                </div>
+
+                <div class="button-group">
+                    <button type="submit">Send</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>
